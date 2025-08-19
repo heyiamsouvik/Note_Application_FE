@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* General toast style */
+.Toastify__toast {
+  font-size: 0.85rem;         /* smaller text */
+  padding: 6px 14px;
+  min-height: 36px;
+  max-width: 280px;           /* keep compact */
+  border-radius: 9999px;      /* fully rounded pill style */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Toast body alignment */
+.Toastify__toast-body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+/* Close button smaller */
+.Toastify__close-button {
+  font-size: 12px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .Toastify__toast {
+    font-size: 0.75rem;
+    padding: 5px 12px;
+    max-width: 90%;     /* fit better on small screens */
+    border-radius: 9999px;
+  }
+}
